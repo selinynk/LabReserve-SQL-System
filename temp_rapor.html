@@ -1,0 +1,139 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body { font-family: 'Times New Roman', serif; font-size: 12pt; }
+        h1, h2 { font-weight: bold; }
+        .center { text-align: center; }
+        table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+        th, td { border: 1pt solid black; padding: 5px; text-align: left; }
+    </style>
+</head>
+<body>
+
+    <div class="center">
+        <b>T.C<br>KASTAMONU ÜNİVERSİTESİ<br>MÜHENDİSLİK MİMARLIK FAKÜLTESİ<br>BİLGİSAYAR MÜHENDİSLİĞİ</b><br><br><br>
+        (Buraya Kastamonu Üniversitesi Logosunu Ekleyiniz)<br><br><br>
+        <b>DERS KODU VE DERS ADI</b><br><br>
+        <b>PROJE ADI: Üniversite Laboratuvar Cihaz Rezervasyon ve Kullanım Log Sistemi</b><br><br><br>
+        <b>PROJE SAHİBİ</b><br>
+        <span style="color:red">Okul No Ad Soyad</span><br><br><br>
+        KASTAMONU<br>2026
+    </div>
+
+    <br style="page-break-after: always;">
+
+    <h2>Proje Alan Tanımı</h2>
+    <p>Günümüzde üniversite laboratuvarlarındaki cihazların (osiloskop, mikroskop, deney setleri vb.) kullanımı genellikle manuel kayıt defterleri ile veya sözlü olarak yürütülmektedir. Bu durum, cihazların aynı saatte birden fazla kişiye söz verilmesi (çakışma), arızalanan cihazların takibinin yapılamaması ve geçmişe dönük kullanım istatistiklerinin (hangi cihazın ne kadar sık kullanıldığı) hesaplanamaması gibi yönetimsel problemlere yol açmaktadır.</p>
+    <p>Bu proje kapsamında; manuel kayıt sistemini tamamen ortadan kaldırarak elektronik ve merkezi bir veri tabanı tabanlı 'Laboratuvar Cihaz Rezervasyon ve Kullanım Log Sistemi' geliştirilmesi hedeflenmiştir. Bu sistem sayesinde öğrenciler ve akademisyenler, ihtiyaç duydukları cihazları önceden rezerve edebilecektir. Yapılacak uygulamanın avantajları şu şekilde sıralanabilir:</p>
+    <ul>
+        <li>Merkezi sistem ile cihaz rezervasyonlarındaki saat/tarih çakışmaları tamamen ortadan kalkmaktadır.</li>
+        <li>Cihazlarda meydana gelebilecek arıza durumlarında sistem kayıtlarından (log) cihaza en son kimin eriştiği kesin olarak bilineceği için donanım güvenliği artmaktadır.</li>
+        <li>Rol tabanlı yapı sayesinde (Öğrenci, Akademisyen) yetkisiz kişilerin kritik cihazlara rezervasyon yapması engellenebilmektedir.</li>
+        <li>Hangi laboratuvarda hangi cihazların aktif veya arızalı olduğu yönetim tarafından anlık olarak raporlanabilmektedir.</li>
+    </ul>
+
+    <h2>Kabul ve Kısıtlar</h2>
+    <p>Bilgi sisteminin veri tabanında tarama yapılacağı, cihazların, laboratuvarların ve kullanıcı verilerinin halihazırda sisteme kayıtlı veya sistem yöneticisi (Admin) tarafından kaydedilebilir olduğu varsayılmaktadır. Sisteme yeni kullanıcı, cihaz veya laboratuvar ekleme yetkisi sadece yetkili personelde (DBA veya Admin) bulunmaktadır.</p>
+    <p>Rezervasyon işleminin yapılabilmesi için kullanıcının sistemde 'Akademisyen' veya 'Ögrenci' rolüyle tanımlı olması zorunludur. Dolayısıyla KVKK kapsamında kimlik ve rol bilgilerinin gizliliğine ihtiyaç duyulmaktadır.</p>
+    <p>Sistemdeki temel kısıtlar (İş Kuralları) şunlardır:</p>
+    <ol>
+        <li>Bir cihaz, aynı tarih ve saat aralığında yalnızca bir kişi tarafından rezerve edilebilir.</li>
+        <li>Sadece 'Aktif' durumdaki cihazlar rezerve edilebilir. 'Arızalı' veya 'Bakımda' olan cihazlar rezerve edilemez.</li>
+        <li>Her rezervasyon işlemi, sistemin KullanimLoglari tablosunda işlem saati ile birlikte kalıcı olarak kayıt altına alınacaktır.</li>
+    </ol>
+
+    <br style="page-break-after: always;">
+
+    <h2>Proje Zaman-İş Çizelgesi</h2>
+    <table>
+        <tr><th>GÖREVLER</th><th>Başlangıç Tarihi</th><th>Tamamlanma Süresi</th><th>Bitiş Tarihi</th></tr>
+        <tr><td>Proje Alan Tanımı, Kabul ve Kısıtların Belirlenmesi</td><td>20.03.2026</td><td>3 Gün</td><td>23.03.2026</td></tr>
+        <tr><td>Proje İş-zaman Çizelgesinin Oluşturulması</td><td>24.03.2026</td><td>2 Gün</td><td>26.03.2026</td></tr>
+        <tr><td>Ekip Organizasyon Şemasının Oluşturulması</td><td>26.03.2026</td><td>1 Gün</td><td>27.03.2026</td></tr>
+        <tr><td>Risk Tablosunun Oluşturulması</td><td>28.03.2026</td><td>2 Gün</td><td>30.03.2026</td></tr>
+        <tr><td>Kullanıcı Senaryolarının Modellenmesi</td><td>31.03.2026</td><td>4 Gün</td><td>04.04.2026</td></tr>
+        <tr><td>Sözleşmelerin Hazırlanması</td><td>05.04.2026</td><td>2 Gün</td><td>07.04.2026</td></tr>
+        <tr><td>Veritabanının Modellenmesi</td><td>08.04.2026</td><td>5 Gün</td><td>13.04.2026</td></tr>
+        <tr><td>Kullanıcı Ekranlarının Modellenmesi</td><td>14.04.2026</td><td>3 Gün</td><td>17.04.2026</td></tr>
+        <tr><td>Veritabanının Oluşturulması</td><td>18.04.2026</td><td>2 Gün</td><td>20.04.2026</td></tr>
+        <tr><td>İleri SQL Programlama</td><td>21.04.2026</td><td>4 Gün</td><td>25.04.2026</td></tr>
+    </table>
+    <p><i>(Lütfen hocanızın şablonundaki Gantt Diyagramı görselini buraya yerleştirin veya Gantt oluşturucu sitemizden alınız.)</i></p>
+
+    <br style="page-break-after: always;">
+
+    <h2>Proje Görevleri</h2>
+    <table>
+        <tr><th>Sorumlusu</th><th>Görev</th></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Proje alan tanımı</td></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Kabul ve kısıtlar</td></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Senaryo 1: Yeni cihazın laboratuvara eklenmesi</td></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Senaryo 2: Öğrencinin laboratuvarları listelemesi</td></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Senaryo 3: Kullanıcının cihaz rezervasyon talebi oluşturması</td></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Senaryo 4: Çakışma kontrolü yapılması ve rezervasyon onayı</td></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Gantt Diyagramı Çizimi</td></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Use Case (Kullanım Durumu) Diyagramı</td></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Veritabanı ER Diyagramı çizimi</td></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Risk Tablosu ve UML</td></tr>
+        <tr><td>Okul No Ad Soyad</td><td>Yazılım Kodlaması</td></tr>
+    </table>
+
+    <br style="page-break-after: always;">
+
+    <h2>Risk Tablosu</h2>
+    <table>
+        <tr><th>ID - Adı</th><th>Türü/Grubu</th><th>Etkisi</th><th>Olasılık</th><th>Çözüm</th></tr>
+        <tr><td>1 - Aynı cihaza birden fazla rezervasyon isteği</td><td>DB/Sürec</td><td>Çok</td><td>Yüksek</td><td>Procedure içinde DATETIME kontrolü</td></tr>
+        <tr><td>2 - Yüksek boyutlu kullanım loglarının performansı düşürmesi</td><td>Teknoloji</td><td>Orta</td><td>Yüksek</td><td>Log tablolarına Index yapılması</td></tr>
+        <tr><td>3 - Kötü niyetli SQL Injection saldırısı yapılması</td><td>Teknoloji</td><td>Çok</td><td>Düşük</td><td>Parametrik sorgular ve SP'ler kullanılması</td></tr>
+        <tr><td>4 - Geliştirme süreci hedeflerinin aksaması</td><td>İş Yönetimi</td><td>Çok</td><td>Orta</td><td>Gantt şemasına sıkı uyum</td></tr>
+        <tr><td>5 - Kullanıcıların sistemi karmaşık bulması</td><td>Müşteri</td><td>Orta</td><td>Orta</td><td>Ekranların 3 tıkla tamamlanabilmesi</td></tr>
+    </table>
+
+    <br style="page-break-after: always;">
+
+    <h2>Veritabanı Tasarımı (Tablolar, Sütunlar ve Veri Tipleri)</h2>
+    <p>Bu bölümde sistemin temelini oluşturan 5 ana tablonun yapısı (DDL), içerdiği veri tipleri (Data Types) ve kısıtlamaları (Constraints) detaylandırılmıştır.</p>
+
+    <h3>1. Kullanicilar Tablosu</h3>
+    <ul>
+        <li>KullaniciID (PK): INT - Otomatik artan (Identity 1,1) birincil anahtardır.</li>
+        <li>Ad: NVARCHAR(50) - Kullanıcının adı.</li>
+        <li>Soyad: NVARCHAR(50) - Kullanıcının soyadı.</li>
+        <li>Rol: NVARCHAR(20) - Kullanıcının sistemdeki yetki seviyesi (Örn: Öğrenci, Akademisyen, Admin).</li>
+    </ul>
+
+    <h3>2. Laboratuvarlar Tablosu</h3>
+    <ul>
+        <li>LabID (PK): INT - Otomatik artan (Identity 1,1) laboratuvar birincil anahtarı.</li>
+        <li>LabAdi: NVARCHAR(100) - Laboratuvarın adı (Örn: Elektronik Labı).</li>
+        <li>Konum: NVARCHAR(100) - Laboratuvarın binadaki konumu (Örn: A Blok Zemin Kat).</li>
+    </ul>
+
+    <h3>3. Cihazlar Tablosu</h3>
+    <ul>
+        <li>CihazID (PK): INT - Otomatik artan (Identity 1,1) cihaz birincil anahtarı.</li>
+        <li>LabID (FK): INT - Cihazın laboratuvar Yabancı Anahtarı.</li>
+        <li>CihazAdi: NVARCHAR(100) - Cihazın marka/modeli (Örn: Dijital Osiloskop).</li>
+        <li>Durum: NVARCHAR(20) - Cihazın o an rezerve edilmeye uygunluğu (Aktif, Arızalı).</li>
+    </ul>
+
+    <h3>4. Rezervasyonlar Tablosu</h3>
+    <ul>
+        <li>RezervasyonID (PK): INT - Otomatik artan rezervasyon numarası.</li>
+        <li>KullaniciID (FK): INT - Rezervasyonu yapan kullanıcının referans anahtarı.</li>
+        <li>CihazID (FK): INT - Rezerve edilen cihazın referans anahtarı.</li>
+        <li>BaslangicZamani: DATETIME - Kiralama başlangıcı.</li>
+        <li>BitisZamani: DATETIME - Kiralama bitişi.</li>
+    </ul>
+
+    <h3>5. KullanimLoglari Tablosu</h3>
+    <ul>
+        <li>LogID (PK): INT - Log işlem numarası.</li>
+        <li>Mesaj: NVARCHAR(500) - Yapılan işlemin detay metni.</li>
+        <li>IslemTarihi: DATETIME - İşlemin sistem saatine göre (GETDATE) zamanı.</li>
+    </ul>
+
+</body>
+</html>
